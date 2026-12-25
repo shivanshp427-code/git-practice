@@ -2,17 +2,18 @@
 
 Practice on Java constructors, singleton pattern, `static` members, and nested classes.
 
-## Classwork (`CW_1.java` - `CW_6.java`)
-- `CW_1`: Basic constructor (`Student`).
-- `CW_2`: Default constructor.
-- `CW_3`: Parameterized constructor.
-- `CW_4`: Copy constructor.
-- `CW_5`: Private constructor.
-- `CW_6`: Constructor overloading.
+## Classwork (`p1_constructors/`)
+- `BasicConstructor.java`: Basic constructor (`Student`).
+- `DefaultConstructor.java`: Default constructor.
+- `ParameterizedConstructor.java`: Parameterized constructor.
+- `CopyConstructor.java`: Copy constructor.
+- `PrivateConstructor.java`: Private constructor.
+- `ConstructorOverloading.java`: Constructor overloading.
 
-## Practice Questions (`Q_1A.java` - `Q_5.java`)
-- `Q_1A` - `Q_1B`: Static helper method (`utils.square`) usage.
-- `Q_2`: Basic `Calc` class practice.
-- `Q_3`: Singleton `Logger` using a private constructor and `getInstance()`.
-- `Q_4`: Inner class accessing an outer class `private` field.
-- `Q_5`: Shared `static` counter across instances.
+## Practice Questions (`QUESTIONS/`)
+- `Q1A_PackageImport.java`: Importing and calling a static utility method across packages.
+- `Q1B_StaticSquare.java`: Static `square` method inside a nested utility class.
+- `Q2_MethodChaining.java`: Method chaining by returning `this` (`Calc`).
+- `Q3_SingletonLogger.java`: Singleton `Logger` using a private constructor and `getInstance()`.
+- `Q4_InnerClass.java`: Non-static inner class accessing an outer class `private` field.
+- `Q5_StaticCounter.java`: Shared `static` counter across instances.

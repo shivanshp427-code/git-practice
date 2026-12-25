@@ -2,25 +2,25 @@
 
 Matrix basics, standard traversal problems, and practice questions.
 
-## Classwork (`CW_1.java` - `CW_5.java`)
-- `CW_1` - `CW_2`: Taking 2D array input and searching for a key.
-- `CW_3`: Spiral matrix traversal.
-- `CW_4`: Primary and secondary diagonal sum.
-- `CW_5`: Staircase search in a sorted matrix.
+## Classwork
+- `CW1_MatrixInputPrint.java` - `CW2_MatrixSearch.java`: Taking 2D array input and searching for a key.
+- `CW3_SpiralMatrix.java`: Spiral matrix traversal.
+- `CW4_DiagonalSum.java`: Primary and secondary diagonal sum.
+- `CW5_StaircaseSearch.java`: Staircase search in a sorted matrix.
 
 ## Homework
-- `HW_P1`: Matrix search / max practice.
-- `HW_Q1`: Count occurrences of `7` in a 2D array.
-- `HW_Q2`: Sum of elements in a given row.
-- `HW_Q3`: Transpose of a rectangular matrix.
+- `HW0_MaxElementInMatrix.java`: Matrix max element & position practice.
+- `HW1_CountSevens.java`: Count occurrences of `7` in a 2D array.
+- `HW2_SecondRowSum.java`: Sum of elements in the second row.
+- `HW3_TransposeMatrix.java`: Transpose of a rectangular matrix.
 
 ## Practice Questions (`QUESTIONS/`)
-- `Q1`: Print matrix.
-- `Q2`: Row and column sums.
-- `Q3`: Print transpose.
-- `Q4`: Main and secondary diagonal sums.
-- `Q5`: Check if a matrix is symmetric.
-- `SKEW`: Check if a matrix is skew-symmetric.
+- `Q1_PrintMatrix.java`: Print matrix.
+- `Q2_RowAndColSums.java`: Row and column sums.
+- `Q3_MatrixTranspose.java`: Print transpose.
+- `Q4_DiagonalSums.java`: Main and secondary diagonal sums.
+- `Q5_SymmetricMatrix.java`: Check if a matrix is symmetric.
+- `Q6_SkewSymmetricMatrix.java`: Check if a matrix is skew-symmetric.
 
 ## Notes
 - Keep track of `matrix.length` (rows) vs `matrix[0].length` (columns) carefully for non-square matrices.

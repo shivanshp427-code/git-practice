@@ -1,4 +1,4 @@
-package OOPS_5;
+package OOPS_5.QUESTIONS;
 
 public class Q2_AbsConstructor {
     static abstract class Vehicle {

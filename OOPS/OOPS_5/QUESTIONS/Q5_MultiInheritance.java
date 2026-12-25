@@ -1,4 +1,4 @@
-package OOPS_5;
+package OOPS_5.QUESTIONS;
 
 public class Q5_MultiInheritance {
     interface A {

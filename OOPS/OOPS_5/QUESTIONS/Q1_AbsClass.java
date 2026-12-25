@@ -1,4 +1,4 @@
-package OOPS_5;
+package OOPS_5.QUESTIONS;
 
 public class Q1_AbsClass {
     static abstract class Shape {
