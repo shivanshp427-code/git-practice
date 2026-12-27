@@ -14,7 +14,7 @@ Author: Shivansh Patel
 - [x] Day 5: Core Java Mixed Revision
 - [x] Logic Building: 50 Questions Practice
 - [x] Arrays, 2D Arrays, ArrayList, Strings & Sorting
-- [x] OOPS 1 - 5: Classes, Constructors, Inheritance, Access Control & Interfaces
+- [x] OOPS 1 - 6: Classes, Constructors, Inheritance, Interfaces & Generics
 
 ## Folder Guide
 - JAVA_FUNDAMENTALS/01_Variables_DataTypes: Basics, memory sizes, ASCII conversions, and geometry formulas.
@@ -38,3 +38,4 @@ Author: Shivansh Patel
 - OOPS/OOPS_3: Inheritance chains, overriding, method hiding, and interfaces.
 - OOPS/OOPS_4: Access modifiers, overloading, `equals`/`hashCode`, and `Object` methods.
 - OOPS/OOPS_5: Abstract classes, interfaces, composition, and nested interfaces.
+- OOPS/OOPS_6: Abstract shapes, custom generics, wildcards, and `Comparable`/`Comparator`.
